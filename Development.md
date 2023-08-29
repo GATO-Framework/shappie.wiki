@@ -1,5 +1,18 @@
 ## Development
 
+For local development you'll need to setup a couple of things:
+- You'll need your own discord bot token
+- You'll need a development database
+
+## Development Database
+
+We use Docker Compose for local development. There is a `docker-compose.override.yml` file that is meant specifically for local deployments because it defines the local database. Docker Compose will automatically use this file unless you explicitly force it not to. This is designed to make development processes as streamlined as possible while purposefully adding a small amount of friction to the production deployment.
+
+In short, you can use Docker Compose to start the application without worrying about the override file, as this we be handled automatically. Typically, we run the application with:
+```shell
+docker compose up -d
+```
+
 ### Recreate the Database
 ```shell
 docker-compose stop db
