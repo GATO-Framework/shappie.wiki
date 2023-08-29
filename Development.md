@@ -10,7 +10,7 @@ We use Docker Compose for local development. There is a `docker-compose.override
 
 In short, you can use Docker Compose to start the application without worrying about the override file, as this we be handled automatically. Typically, we run the application with:
 ```shell
-docker compose up -d
+docker-compose up --build -d
 ```
 
 ### Recreate the Database
